@@ -5,4 +5,4 @@ timm==0.4.12
 yacs
 einops
 tensorboardX
-monai==0.8.0
+monai==1.5.2rc1

@@ -1,6 +1,6 @@
-torch==1.9.1
-monai==0.7.0
+torch==2.8.0
+monai==1.5.2rc1
 nibabel==3.1.1
-tqdm==4.59.0
+tqdm==4.66.3
 einops==0.3.0
 tensorboardX==2.1

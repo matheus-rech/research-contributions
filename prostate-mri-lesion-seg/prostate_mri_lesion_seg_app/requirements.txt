@@ -7,7 +7,7 @@ coverage>=5.5
 parameterized
 matplotlib
 scikit-image>=0.17.2
-pydicom~=2.3.0
+pydicom~=3.0.2
 PyPDF2>=2.11.1
 highdicom>=0.18.2
 SimpleITK>=2.0.0
